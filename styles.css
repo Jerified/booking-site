@@ -1,0 +1,185 @@
+body {
+    background-color: hsl(41, 100%, 93%);
+    display: flex;
+    font-size: 14px;
+    min-height: 100dvh;
+    /* width: 100%; */
+    font-family: "DM sans serif", sans-serif;
+}
+
+.sidebar {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+ 
+    .divider {
+        width: 250px;
+        height: 1px;
+        background-color: hsl(33, 17%, 41%);
+        margin-top: 10px;
+    }
+
+    .side-bar-item {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding-left: 10px;
+    }
+     .side-bar-hover:hover {
+            background-color: white;
+            /* width: 100%; */
+            /* margin-top: 10px; */
+        border-radius: 10px;
+        padding-left: 10px;
+        cursor: pointer;
+    
+    }
+
+    .side-bar-img {
+        fill: hsl(33, 17%, 41%);
+        stroke: hsl(33, 17%, 41%);
+        color: hsl(33, 17%, 41%);
+    }
+
+    .side-bar-current {
+        background-color: white;
+        margin-top: 10px;
+        border-radius: 10px;
+        padding-left: 10px;
+        
+        .side-bar-item-indicator {
+            background-color: hsl(340, 48%, 52%);
+            border-radius: 100%;
+            padding: 1.5px 7px;
+            color: white;
+            margin-left: auto;
+            margin-right: 10px;
+            font-style: italic;
+        }
+
+    }
+
+    .side-bar-bottom {
+        
+    }
+    .side-bar-weather {
+        background-color: hsl(44, 84%, 75%);
+        border-radius: 20px;
+        padding: 5px 20px;
+        position: relative;
+        overflow: hidden;
+
+        .sun {
+            position: absolute;
+            right: 0;
+            top: -30px;
+            
+        }
+        
+    }
+
+
+}
+
+.dividers {
+        width: 1px;
+        min-height: 100dvh;
+        background-color: hsl(33, 17%, 41%);
+        
+    }
+
+    .main-content {
+        /* display: flex;
+        flex-grow: 1; */
+        width: 100%;
+    }
+
+    .booking-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 25px;
+        margin: 0px 40px;
+        font-size: small;
+    
+    } 
+
+        .book1 {
+           border: 1px solid hsl(22, 72%, 56%);
+           padding: 10px 20px;
+           border-radius: 25px;
+           background-color: transparent;
+           font-weight: bold;
+           
+           
+        }
+        .book1:hover {
+            cursor: pointer;
+            background-color: hsl(22, 72%, 56%);
+            color: white;
+            
+        }
+      .book2 {
+           padding: 10px 20px;
+           border-radius: 25px;
+           background-color: hsl(33, 15%, 15%);
+           font-weight: bold;
+           color: white;
+           
+           
+        }
+        .book2:hover {
+            cursor: pointer;
+            background-color: transparent;
+            color: hsl(33, 15%, 15%);
+            
+        }
+
+        .booking-buttons {
+            display: flex;
+            gap: 16px;
+        }
+
+        .booking-content {
+           display: flex;
+           justify-content: center;
+           margin: 50px 0px;
+           
+        }
+
+        .booking-card-1 {
+            width: 430px;
+            height: 450px;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0px 15px 30px 0px rgba(0, 0, 0, 0.1);
+            transform: skewY(-5deg);
+            
+        }
+        .booking-card-2 {
+           width: 430px;
+            height: 450px;
+            background-color:  hsl(18, 62%, 47%);
+            border-radius: 20px;
+            box-shadow: 0px 15px 30px 0px rgba(0, 0, 0, 0.1);
+            transform: skew(-5deg);
+            position: relative;
+            top: -20px
+
+            
+        }
+      
+         
+    
+            
+            
+            
+
+              
+         
+
+    
+            
+         
+        
